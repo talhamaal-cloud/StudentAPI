@@ -61,4 +61,4 @@ The following HTTP methods were successfully tested:
 - DELETE
 
 ## Author
-Student API Assignment
+Dalha Adan Maalim
