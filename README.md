@@ -1,64 +1,44 @@
-# Student API
+# Student Management System
 
-## Project Description
-This project is a simple Student REST API developed using Python, Django, and Django REST Framework.
+A simple Student Management System built using Python and Django.
 
-It allows users to create, retrieve, update, and delete student records using HTTP methods.
+## Features
+
+### Student REST API
+- View all students
+- Add a new student
+- Update student information
+- Delete student records
+
+### Student GUI
+- Add students using an HTML form
+- View the student list
+- Edit student information
+- Delete student records
 
 ## Technologies Used
-- Python 3.13
+- Python
 - Django
 - Django REST Framework
-- SQLite Database
-
-## Student Model
-Each student has the following fields:
-- ID
-- Name
-- Age
-- Email
-- Course
-
-## API Endpoints
-
-| HTTP Method | Endpoint | Description |
-|---|---|---|
-| GET | `/api/students/` | Retrieve all students |
-| POST | `/api/students/` | Create a new student |
-| GET | `/api/students/1/` | Retrieve a student by ID |
-| PUT | `/api/students/1/` | Update a complete student record |
-| PATCH | `/api/students/1/` | Update selected student fields |
-| DELETE | `/api/students/1/` | Delete a student |
+- HTML
+- CSS
+- SQLite
 
 ## How to Run the Project
 
-1. Clone the repository:
-   `git clone https://github.com/talhamaal-cloud/StudentAPI.git`
-
+1. Clone the repository.
 2. Open the project folder.
+3. Activate the virtual environment.
+4. Run the following command:
 
-3. Create and activate a virtual environment:
-   `py -3.13 -m venv venv`
+```bash
+python manage.py runserver
+```
 
-4. Install dependencies:
-   `python -m pip install django djangorestframework`
+5. Open the GUI in your browser:
 
-5. Apply migrations:
-   `python manage.py migrate`
+`http://127.0.0.1:8000/api/gui/`
 
-6. Start the server:
-   `python manage.py runserver`
+## Project Purpose
 
-7. Open the API:
-   `http://127.0.0.1:8000/api/students/`
-
-## Testing
-The following HTTP methods were successfully tested:
-- GET
-- POST
-- PUT
-- PATCH
-- DELETE
-
-## Author
-Dalha Adan Maalim
+This project demonstrates basic student record management using Django, REST API development, and an HTML-based graphical user interface.
